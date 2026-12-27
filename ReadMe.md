@@ -1,48 +1,59 @@
-# 💫 About Me
+# Fernando Holtz Ventura
 
-### 🚀 De Professor a Analista de Dados
+**Desenvolvimento Full Stack · Back-end & APIs · Mobile · Segurança de Aplicações**
 
-Com um background sólido no ensino público, onde lecionei **Ciencias da Computação e Pensamento Computacional**, descobri minha paixão por tecnologia ao ensinar lógica e resolução de problemas através de códigos.
+Software Development · Technical Educator · AppSec-oriented
 
-Atualmente, estou em **transição de carreira para Análise de Dados**. Minha experiência prévia me deu a base lógica necessária para mergulhar em estatística e manipulação de dados. Meu objetivo agora é transformar números brutos em insights estratégicos que gerem impacto real.
+[LinkedIn](https://www.linkedin.com/in/fernando-holtz-ventura-9b964a91/) · [Portfólio web — preview](https://fernandoholtz.github.io/HOLTZ-SITE-OFICIAL/) · [English summary](#english-summary)
 
-**O que estou estudando agora:**
-* 📊 Análise e Visualização de Dados
-* 🐍 Python e SQL para manipulação de dados
-* 📈 Estatística aplicada a negócios
+## Sobre mim
 
----
+Sou professor de Desenvolvimento de Sistemas na rede estadual de ensino desde 2023 e desenvolvo projetos próprios de software. Minha formação em tecnologia e minha experiência com ensino de programação contribuem para uma abordagem que une resolução de problemas, arquitetura, documentação e comunicação técnica.
 
-## 🌐 Socials
+Meu foco profissional é construir aplicações web e mobile, APIs e integrações, com atenção à experiência do usuário, à qualidade do código e à segurança desde a concepção. Atualmente, aprofundo meus conhecimentos em **Application Security (AppSec)**, especialmente segurança de aplicações e de APIs.
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/fernandoholtz#6949) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/fernandoholtzventura) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-holtz-ventura-9b964a91/)
+Busco oportunidades em desenvolvimento de software, Full Stack e Back-end, com interesse em segurança de aplicações, projetos remotos e equipes internacionais.
 
----
+## Stack e áreas de atuação
 
-## 💻 Tech Stack
+| Área | Tecnologias e práticas |
+| --- | --- |
+| **Web & Front-end** | HTML, CSS, JavaScript, React, Next.js, interfaces responsivas |
+| **Mobile** | React Native, Expo |
+| **Back-end & APIs** | Node.js, Python, Java/Spring Boot, APIs REST, integrações |
+| **Dados & persistência** | SQL, MySQL, Firebase, modelagem de dados |
+| **Desenvolvimento & qualidade** | Git, GitHub, GitHub Actions, testes automatizados, documentação, Figma |
 
-### 📊 Data Analysis & BI
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+### Foco de aprofundamento em segurança
 
-### 🌐 Web & Code Background
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+- Segurança de APIs REST e aplicações web/mobile.
+- Autenticação e autorização (OAuth 2.0, JWT, MFA).
+- OWASP, proteção de dados e prevenção de falhas de lógica de negócio.
+- Integrações de pagamento, webhooks e práticas de desenvolvimento seguro.
 
----
+## Projetos selecionados
 
-## 📊 GitHub Stats
+| Projeto | Descrição |
+| --- | --- |
+| **[holtz. — Estúdio digital](https://github.com/fernandoholtz/HOLTZ-SITE-OFICIAL)** | Site comercial trilíngue em homologação, com interfaces responsivas, visualizações planetárias em WebGL/Canvas, atendimento assistido local e testes automatizados. HTML, CSS, JavaScript e GitHub Actions. [Prévia do site](https://fernandoholtz.github.io/HOLTZ-SITE-OFICIAL/). |
+| **[Nexo Assist — Site público](https://github.com/fernandoholtz/nexo-assist-site)** | Interface web comercial de uma solução de gestão de serviços e ordens de serviço em desenvolvimento. O aplicativo e o back-end possuem código privado. |
+| **[Compilador Mini-Lisp](https://github.com/fernandoholtz/compilador)** | Projeto de estudo em Python envolvendo análise léxica, sintática e semântica, estruturação de código e geração de instruções MEPA. |
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fernandoholtz&theme=radical&hide_border=false&include_all_commits=true&count_private=false" alt="Fernando's GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fernandoholtz&theme=radical&hide_border=false" alt="Fernando's Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandoholtz&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
-</div>
+## Formação e experiência
 
----
+- **Análise e Desenvolvimento de Sistemas** — tecnólogo.
+- **Ciência da Computação** — bacharelado em andamento.
+- **Pós-graduações** em Back-end e Ciência de Dados.
+- **Professor de Desenvolvimento de Sistemas** — experiência com ensino de programação, back-end, arquitetura e análise de sistemas, desenvolvimento mobile e ciência de dados.
 
-<div align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=fernandoholtz&icon=0&color=0" alt="Visit Counter" />
-  </a>
-</div>
+## English summary
+
+I am a software developer and technical educator based in Brazil, with experience teaching systems development since 2023.
+
+I build web and mobile projects, work with REST APIs and integrations, and am deepening my knowledge of application and API security. My technical background includes JavaScript, React, React Native, Node.js, Python, Java/Spring Boot, SQL and Git.
+
+I hold a degree in Systems Analysis and Development, have postgraduate studies in back-end development and data science, and am currently pursuing a bachelor's degree in Computer Science.
+
+I'm interested in software development, back-end engineering, full-stack opportunities and application security, including remote and international projects.
+
+**Connect with me on [LinkedIn](https://www.linkedin.com/in/fernando-holtz-ventura-9b964a91/).**
